@@ -1,0 +1,151 @@
+{
+  "version": 3,
+  "pages404": true,
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "dynamicRoutes": [],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/dns-lookup",
+      "regex": "^/dns\\-lookup(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dns\\-lookup(?:/)?$"
+    },
+    {
+      "page": "/email-test",
+      "regex": "^/email\\-test(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/email\\-test(?:/)?$"
+    },
+    {
+      "page": "/help",
+      "regex": "^/help(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/help(?:/)?$"
+    },
+    {
+      "page": "/imprint",
+      "regex": "^/imprint(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/imprint(?:/)?$"
+    },
+    {
+      "page": "/my-ip",
+      "regex": "^/my\\-ip(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/my\\-ip(?:/)?$"
+    },
+    {
+      "page": "/privacy",
+      "regex": "^/privacy(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/privacy(?:/)?$"
+    },
+    {
+      "page": "/sitemap.xml",
+      "regex": "^/sitemap\\.xml(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/sitemap\\.xml(?:/)?$"
+    },
+    {
+      "page": "/terms",
+      "regex": "^/terms(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/terms(?:/)?$"
+    },
+    {
+      "page": "/tools",
+      "regex": "^/tools(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools(?:/)?$"
+    },
+    {
+      "page": "/tools/browser-fingerprint",
+      "regex": "^/tools/browser\\-fingerprint(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools/browser\\-fingerprint(?:/)?$"
+    },
+    {
+      "page": "/tools/dns-leak",
+      "regex": "^/tools/dns\\-leak(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools/dns\\-leak(?:/)?$"
+    },
+    {
+      "page": "/tools/ipv6-test",
+      "regex": "^/tools/ipv6\\-test(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools/ipv6\\-test(?:/)?$"
+    },
+    {
+      "page": "/tools/port-scanner",
+      "regex": "^/tools/port\\-scanner(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools/port\\-scanner(?:/)?$"
+    },
+    {
+      "page": "/tools/proxy-detector",
+      "regex": "^/tools/proxy\\-detector(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools/proxy\\-detector(?:/)?$"
+    },
+    {
+      "page": "/tools/speed-test",
+      "regex": "^/tools/speed\\-test(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools/speed\\-test(?:/)?$"
+    },
+    {
+      "page": "/tools/webrtc-leak",
+      "regex": "^/tools/webrtc\\-leak(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/tools/webrtc\\-leak(?:/)?$"
+    },
+    {
+      "page": "/whois",
+      "regex": "^/whois(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/whois(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "RSC",
+    "varyHeader": "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Router-Segment-Prefetch",
+    "prefetchHeader": "Next-Router-Prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSuffix": ".prefetch.rsc",
+    "prefetchSegmentHeader": "Next-Router-Segment-Prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments"
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  },
+  "rewrites": []
+}

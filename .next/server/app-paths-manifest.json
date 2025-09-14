@@ -1,0 +1,22 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/speedtest/route": "app/api/speedtest/route.js",
+  "/sitemap.xml/route": "app/sitemap.xml/route.js",
+  "/help/page": "app/help/page.js",
+  "/dns-lookup/page": "app/dns-lookup/page.js",
+  "/my-ip/page": "app/my-ip/page.js",
+  "/email-test/page": "app/email-test/page.js",
+  "/tools/browser-fingerprint/page": "app/tools/browser-fingerprint/page.js",
+  "/tools/dns-leak/page": "app/tools/dns-leak/page.js",
+  "/tools/page": "app/tools/page.js",
+  "/tools/ipv6-test/page": "app/tools/ipv6-test/page.js",
+  "/tools/proxy-detector/page": "app/tools/proxy-detector/page.js",
+  "/tools/port-scanner/page": "app/tools/port-scanner/page.js",
+  "/tools/webrtc-leak/page": "app/tools/webrtc-leak/page.js",
+  "/page": "app/page.js",
+  "/tools/speed-test/page": "app/tools/speed-test/page.js",
+  "/whois/page": "app/whois/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/terms/page": "app/terms/page.js",
+  "/imprint/page": "app/imprint/page.js"
+}

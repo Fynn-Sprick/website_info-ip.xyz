@@ -1,0 +1,22 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/api/speedtest/route": "/api/speedtest",
+  "/sitemap.xml/route": "/sitemap.xml",
+  "/help/page": "/help",
+  "/dns-lookup/page": "/dns-lookup",
+  "/my-ip/page": "/my-ip",
+  "/email-test/page": "/email-test",
+  "/tools/browser-fingerprint/page": "/tools/browser-fingerprint",
+  "/tools/dns-leak/page": "/tools/dns-leak",
+  "/tools/page": "/tools",
+  "/tools/ipv6-test/page": "/tools/ipv6-test",
+  "/tools/proxy-detector/page": "/tools/proxy-detector",
+  "/tools/port-scanner/page": "/tools/port-scanner",
+  "/tools/webrtc-leak/page": "/tools/webrtc-leak",
+  "/page": "/",
+  "/tools/speed-test/page": "/tools/speed-test",
+  "/whois/page": "/whois",
+  "/privacy/page": "/privacy",
+  "/terms/page": "/terms",
+  "/imprint/page": "/imprint"
+}

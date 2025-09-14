@@ -1,0 +1,35 @@
+User-agent: *
+Allow: /
+Allow: /my-ip
+Allow: /tools
+Allow: /whois
+Allow: /dns-lookup
+Allow: /email-test
+Allow: /tools/dns-leak
+Allow: /tools/webrtc-leak
+Allow: /tools/ipv6-test
+Allow: /tools/browser-fingerprint
+Allow: /tools/port-scanner
+Allow: /tools/proxy-detector
+Allow: /tools/speed-test
+Allow: /help
+
+# Block Legal & Support pages from search engines
+Disallow: /privacy
+Disallow: /terms
+Disallow: /impressum
+Disallow: /datenschutz
+Disallow: /kontakt
+Disallow: /imprint
+Disallow: /contact
+
+# Block admin and API routes
+Disallow: /api/
+Disallow: /_next/
+Disallow: /admin/
+
+# Sitemap location
+Sitemap: https://info-ip.xyz/sitemap.xml
+
+# Crawl delay (optional - helps prevent server overload)
+Crawl-delay: 1
